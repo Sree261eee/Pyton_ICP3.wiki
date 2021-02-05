@@ -16,6 +16,13 @@ Prob3:
 
 ![](https://github.com/Sree261eee/Pyton_ICP3/blob/master/screenshot/Prob3.JPG)
 
+
+
+
+here I have attached a youtube link:
+
+https://youtu.be/tMnzQJqLOdc
+
 Numpy random vector of size 20 , reshape to 4 by 5 and replace max in each row by 0 
 
 
